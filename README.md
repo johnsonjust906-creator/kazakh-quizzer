@@ -1,27 +1,39 @@
 # КВИЗЕР — Kazakh Language Learning
 
-A learning application built around the supplied school materials for studying Kazakh, with Russian support.
+A Kazakh-first, Russian-supported learning app built around the supplied school materials.
+
+## Run
+
+```sh
+npm test
+python3 -m http.server 8080
+```
+
+Open `http://localhost:8080`. No application dependencies or build step are required.
+
+## Features
+
+- Six curriculum sections
+- Searchable Kazakh–Russian dictionary
+- `.pl` lesson import
+- Vocabulary multiple-choice practice
+- Three-tick word mastery and local progress
+- Responsive interface and installable offline PWA shell
 
 ## Source corpus
 
-The initial corpus is based on 13 photographs processed on 2026-12-19:
+The initial source collection was processed from 13 photographs: 6 thematic units, 201 vocabulary entries, 84 tasks (59 checkable and 25 requiring review), and 18 supplementary blocks. Original and reconstructed content must remain distinguishable.
 
-- 6 thematic units
-- 201 vocabulary entries (reported source count)
-- 84 individual tasks: 59 with checkable answers and 25 requiring verification
-- 18 supplementary exercises/reference blocks
+The repository currently includes the six-unit manifest and one imported grammar/analysis `.pl` lesson. The complete prepared corpus files were not available to the repository-writing process, so missing unit texts and tasks have not been invented. See [content policy](docs/content-policy.md), [content model](docs/content-model.md), and [implementation notes](docs/implementation.md).
 
-See [content policy](docs/content-policy.md) and [content model](docs/content-model.md).
+## Integrity rules
 
-## Content integrity
+- Preserve Kazakh source wording and separate Russian translations.
+- `→` indicates a source answer key; `?` means tentative and must not be auto-graded.
+- Missing keys and open-ended tasks are not auto-graded.
+- Never label reconstructed or generated content as original.
+- Student handwriting is not an authoritative answer key.
 
-- Preserve the Kazakh source wording.
-- Russian translations are support material, not replacements for source text.
-- Never present reconstructed or generated material as an original source.
-- Only confirmed answer keys may be auto-graded.
-- Tentative answers, missing keys, and open-ended tasks must not be auto-graded as if they had a definitive answer.
-- Student handwriting and uncertain OCR/transcription are not authoritative answer keys.
+## Hosting
 
-## Current status
-
-This repository starts with the project brief and content-data contract. Product requirements, interface, application architecture, and learning mechanics remain open for discussion.
+Enable GitHub Pages in Settings → Pages, select `main` and `/ (root)`. The app is static and requires no build step.

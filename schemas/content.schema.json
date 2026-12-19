@@ -1,0 +1,201 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kvizer.local/schemas/content.schema.json",
+  "title": "Kvizer educational content",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "units"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/unit"
+      }
+    }
+  },
+  "$defs": {
+    "status": {
+      "enum": [
+        "confirmed",
+        "tentative",
+        "unknown",
+        "open",
+        "needs_review"
+      ]
+    },
+    "unit": {
+      "type": "object",
+      "required": [
+        "id",
+        "title_kk",
+        "title_ru",
+        "text_provenance",
+        "vocabulary",
+        "tasks",
+        "supplementary_blocks"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title_kk": {
+          "type": "string"
+        },
+        "title_ru": {
+          "type": "string"
+        },
+        "source_text_kk": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_text_ru": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text_provenance": {
+          "enum": [
+            "original",
+            "normalized",
+            "reconstructed",
+            "missing"
+          ]
+        },
+        "vocabulary": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/vocabulary"
+          }
+        },
+        "tasks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/task"
+          }
+        },
+        "supplementary_blocks": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "vocabulary": {
+      "type": "object",
+      "required": [
+        "id",
+        "term_kk",
+        "translation_ru"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "term_kk": {
+          "type": "string"
+        },
+        "translation_ru": {
+          "type": "string"
+        },
+        "definition_kk": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "definition_ru": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "provenance": {
+          "type": "string"
+        }
+      }
+    },
+    "task": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "grading_status",
+        "source_status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "prompt_kk": {
+          "type": "string"
+        },
+        "prompt_ru": {
+          "type": "string"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "answer": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "value": {},
+            "status": {
+              "$ref": "#/$defs/status"
+            },
+            "accepted_variants": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "grading_status": {
+          "$ref": "#/$defs/status"
+        },
+        "source_status": {
+          "enum": [
+            "original",
+            "normalized",
+            "reconstructed",
+            "student_note",
+            "unclear"
+          ]
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

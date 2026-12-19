@@ -1,6 +1,6 @@
-`Copyright (c) 2026 CHILLY.
+Copyright (c) 2026 CHILLY.
 All Rights Reserved.
 
 Unauthorized copying, modification, distribution, or use of this software, 
 via any medium, is strictly prohibited without the express written permission 
-of the copyright holder.`
+of the copyright holder.

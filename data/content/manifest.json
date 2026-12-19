@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "corpus_date": "2026-12-19",
+  "source_photographs": 13,
+  "reported_totals": {
+    "units": 6,
+    "vocabulary_entries": 201,
+    "individual_tasks": 84,
+    "checkable_tasks": 59,
+    "tasks_requiring_review": 25,
+    "supplementary_blocks": 18
+  },
+  "units": [
+    {
+      "id": "robot-dos",
+      "title_kk": "Робот дос",
+      "title_ru": "Робот-друг",
+      "text_provenance": "normalized"
+    },
+    {
+      "id": "ake-men-bala",
+      "title_kk": "Әке мен бала",
+      "title_ru": "Отец и сын",
+      "text_provenance": "reconstructed"
+    },
+    {
+      "id": "otbasymnyn-bir-kuni",
+      "title_kk": "Отбасымның бір күні",
+      "title_ru": "Один день моей семьи",
+      "text_provenance": "normalized"
+    },
+    {
+      "id": "ananyn-mahabbaty",
+      "title_kk": "Ананың махаббаты",
+      "title_ru": "Материнская любовь",
+      "text_provenance": "reconstructed"
+    },
+    {
+      "id": "ata-ana-zhauapkershiligi",
+      "title_kk": "Ата-ана жауапкершілігі",
+      "title_ru": "Ответственность родителей",
+      "text_provenance": "missing"
+    },
+    {
+      "id": "onegeli-otbasy",
+      "title_kk": "Өнегелі отбасы",
+      "title_ru": "Образцовая семья",
+      "text_provenance": "normalized"
+    }
+  ],
+  "grading_policy": {
+    "confirmed": "automatic grading permitted",
+    "tentative": "never auto-grade",
+    "unknown": "never auto-grade",
+    "open": "no single correct answer; never auto-grade",
+    "needs_review": "never auto-grade"
+  },
+  "limitations": [
+    "Robot test questions 5–7 and part of the ending are obscured.",
+    "Audio is unavailable for Әке мен бала and Ананың махаббаты.",
+    "Three rows in the Айару table are unreadable.",
+    "Parent-responsibility envelopes 1–3 are missing.",
+    "Bingo cipher is partly blurred.",
+    "Student retellings and student-written phrases are not authoritative."
+  ]
+}

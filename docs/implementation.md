@@ -29,7 +29,7 @@ Open `http://localhost:8080`.
 
 ## GitHub Pages
 
-In repository Settings → Pages, select Deploy from a branch, choose `main` and `/ (root)`, then save. The application has no build step.
+In repository Settings → Pages, enable GitHub Pages and select **GitHub Actions** as the build and deployment source. The deployment workflow then publishes the site on pushes to `main`. The application has no build step.
 
 ## Data boundaries
 

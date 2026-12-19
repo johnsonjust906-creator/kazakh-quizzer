@@ -1,0 +1,1 @@
+{"name":"kvizer","version":"0.1.0","private":true,"type":"module","scripts":{"validate":"node scripts/validate-content.mjs","test":"npm run validate"}}

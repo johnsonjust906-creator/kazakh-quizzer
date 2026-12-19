@@ -124,3 +124,5 @@ body{background:var(--bg);color:var(--text)}
 :root[data-theme="dark"] .note{background:#3a3d42;border-color:#5a5e65;color:#e6e7e9}
 :root[data-theme="dark"] .progress-track,:root[data-theme="dark"] .tick{background:#505660}
 :root[data-theme="dark"] .progress-fill,:root[data-theme="dark"] .tick.filled{background:#f1f2f4}
+
+.unit-card-clickable{cursor:pointer;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}.unit-card-clickable:hover,.unit-card-clickable:focus-visible{transform:translateY(-2px);border-color:#9aafe9;box-shadow:0 8px 22px rgba(16,24,40,.07);outline:none}.unit-card-clickable:focus-visible{outline:3px solid rgba(49,95,206,.2);outline-offset:2px}

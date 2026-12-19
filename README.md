@@ -36,4 +36,4 @@ The repository currently includes the six-unit manifest and one imported grammar
 
 ## Hosting
 
-Enable GitHub Pages in Settings → Pages, select `main` and `/ (root)`. The app is static and requires no build step.
+Enable GitHub Pages in Settings → Pages and select **GitHub Actions** as the deployment source. The included workflow publishes the static app on pushes to `main`.

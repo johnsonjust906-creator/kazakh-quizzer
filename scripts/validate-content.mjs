@@ -1,0 +1,13 @@
+import fs from "node:fs";
+import assert from "node:assert/strict";
+const manifest=JSON.parse(fs.readFileSync("data/content/manifest.json","utf8"));
+assert.equal(manifest.units.length,6,"Expected six curriculum units");
+const schema=JSON.parse(fs.readFileSync("schemas/content.schema.json","utf8"));
+assert.equal(schema.title,"Kvizer educational content");
+const pl=fs.readFileSync("data/lessons/grammar-analysis.pl","utf8");
+assert.match(pl,/^\[name\]/m);assert.match(pl,/^\[words\]/m);assert.match(pl,/^\[end\]/m);
+const entries=pl.split(/\r?\n/).filter(line=>/^\s*[-*]\s+.+\[.+\]\s*$/.test(line));
+assert.ok(entries.length>=100,"Expected at least 100 vocabulary entries in imported lesson");
+const app=fs.readFileSync("app.js","utf8");
+for(const feature of ["function parsePL","localStorage","function dictionary","function progress","function renderDrill"])assert.ok(app.includes(feature),"Missing app feature: "+feature);
+console.log("Content validation passed.");console.log("Units: "+manifest.units.length+"; imported vocabulary entries: "+entries.length);
